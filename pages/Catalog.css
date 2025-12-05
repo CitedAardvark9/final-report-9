@@ -1,0 +1,47 @@
+.catalog-container {
+  padding: 30px 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.catalog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.catalog-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.catalog-subtitle {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.catalog-cart-info {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.catalog-toolbar {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.catalog-toolbar .form-control,
+.catalog-toolbar .form-select {
+  max-width: 260px;
+}
+
+/* Product grid */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}

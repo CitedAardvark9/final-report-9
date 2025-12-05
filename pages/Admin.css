@@ -1,0 +1,92 @@
+/* I HATE BOOTSTRAP */
+.container {
+  max-width: 1100px;
+}
+
+/* Headings */
+h1,
+h2 {
+  font-weight: 600;
+}
+
+/* Left preview panel */
+.coupon-preview {
+  background: #0d6efd; /* matches Bootstrap "primary" */
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.coupon-preview p {
+  font-size: 1rem;
+}
+
+/* Right form panel */
+.admin-form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.admin-form input {
+  height: 45px;
+  border-radius: 6px;
+}
+
+/* Buttons */
+.btn-dark {
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Alerts */
+.alert {
+  margin: 15px 0;
+  border-radius: 6px;
+}
+
+/* Flex layout */
+.admin-wrapper {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.admin-left,
+.admin-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Hover effect */
+.btn-dark:hover {
+  background-color: #1b1b1b;
+}
+
+/* Subtle shadow */
+.admin-form,
+.coupon-preview {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.admin-wrapper {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.admin-left,
+.admin-right {
+  flex: 1;
+  min-width: 320px;
+}
+
+.admin-form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
